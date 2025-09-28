@@ -1,0 +1,33 @@
+# ===== Java Build Files =====
+*.jar
+*.war
+*.ear
+
+# ===== Maven =====
+target/
+release.properties
+
+# ===== Logs & Reports =====
+logs/
+*.log
+test-output/
+
+# ===== IntelliJ IDEA =====
+.idea/
+*.iml
+out/
+
+# ===== Eclipse =====
+.classpath
+.project
+.settings/
+
+# ===== OS Files =====
+.DS_Store
+Thumbs.db
+
+# ===== Temporary Files =====
+*.tmp
+*.bak
+*.swp
+*~

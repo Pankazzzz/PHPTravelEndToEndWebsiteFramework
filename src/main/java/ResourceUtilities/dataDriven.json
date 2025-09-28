@@ -1,0 +1,28 @@
+[
+{
+"pageTitle" : "phptravels",
+"journeyType" : "Return",
+"source" : "Singapore",
+"destination" : "HKT - Phuket International Airport",
+"dateConversionFormat" : "dd-MM-yyyy",
+"passengerType" : "Childs",
+"passengerCount" : "1",
+"username" : "Deno",
+"lastName" : "Morea",
+"email" : "deno@gmail.com",
+"phone" : "127628902",
+"address" : "c 5h 415 nanka street kolakata",
+"nationality" : "India",
+"country" : "India",
+"firstName1" : "Deno",
+"lastName1" : "Morea",
+"passport1" : "2672892011",
+"email1" : "deno@gmail.com",
+"phone1" : "125627891",
+"firstName2" : "baby",
+"LastName2" : "morea",
+"passport2" : "99118827382",
+"priceRangeFromLeft" : "50",
+"priceRangeFromRight" : "-10"
+}
+]
